@@ -1,0 +1,24 @@
+WS DynamoDB Practice Notes
+===========================
+
+Environment:
+- EC2 (RHEL)
+- AWS CLI
+- DynamoDB
+
+Commands Used:
+aws dynamodb describe-table --table-name Users
+aws dynamodb put-item --table-name Users --item '{"User_id":{"S":"101"},"name":{"S":"Madhuri"}}'
+aws dynamodb batch-write-item --request-items file://bulk.json
+aws dynamodb get-item --table-name Users --key '{"User_id":{"S":"401"}}'
+
+Errors Faced:
+1. ValidationException – key mismatch
+   Fix: Use exact partition key name (User_id)
+
+2. Error parsing --request-items
+   Fix: Use file://bulk.json and clean JSON
+
+Result:
+Bulk insert successful (UnprocessedItems empty)
+
