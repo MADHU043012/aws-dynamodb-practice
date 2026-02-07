@@ -1,0 +1,22 @@
+{ 
+
+"Users": [
+	    {
+		          "PutRequest": {
+				          "Item": {
+						            "User_id": { "S": "401" },
+							              "name": { "S": "Rahul" }
+								              }
+									            }
+										        },
+											    {
+												          "PutRequest": {
+														          "Item": {
+																            "User_id": { "S": "402" },
+																	              "name": { "S": "Sneha" }
+																		              }
+																			            }
+																				        }
+																					  ]
+																					  }
+
